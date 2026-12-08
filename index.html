@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hello, World!</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <span class="badge">GitHub Pages Test</span>
+    <h1>Hello, World!</h1>
+    <p>
+      This minimalist static site is ready to be hosted on GitHub Pages.
+    </p>
+    <div class="actions">
+      <button id="ping-btn" type="button">Test JS</button>
+      <span id="status" aria-live="polite"></span>
+    </div>
+  </main>
+
+  <script>
+    const btn = document.getElementById('ping-btn');
+    const status = document.getElementById('status');
+    let clicks = 0;
+
+    btn.addEventListener('click', () => {
+      clicks += 1;
+      status.textContent = `Working (${clicks})`;
+    });
+  </script>
+</body>
+</html>
